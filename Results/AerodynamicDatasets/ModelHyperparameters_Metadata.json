@@ -1,0 +1,88 @@
+{
+  "CAVL": {
+    "Metadata": {
+      "description": "CAV-L surrogate-generated aerodynamic reference grid",
+      "vehicle": "CAV-L",
+      "nOriginalObservations": 18,
+      "nMach": 100,
+      "nAlpha": 100,
+      "machBounds": [
+        3.5,
+        23
+      ],
+      "alphaBoundsDeg": [
+        10,
+        20
+      ],
+      "randomSeed": 42,
+      "modelClass": "FlexiblePhysicsConstrainedGPR",
+      "trainingMode": "Full available observation set",
+      "uncertaintyStatus": "Nominal, uncalibrated, pre-projection",
+      "domainNote": "InTrainingBounds indicates rectangular observed bounds; it does not imply independently validated interpolation.",
+      "gridNote": "Regular verification grid; not optimized for density",
+      "matlabVersion": "26.2.0.3468271 (R2026b) Update 2",
+      "createdUTC": "2026-11-19T18:38:18Z"
+    },
+    "gpCL": {
+      "Beta": 0.0040306009973895274,
+      "LengthScales": [
+        0.73094060138790029,
+        1.2583325970203696
+      ],
+      "SigmaF": 0.025446054919298883,
+      "NoiseSigma": 0.0078927854993782569
+    },
+    "gpCD_log": {
+      "Beta": 0.001518781752913963,
+      "LengthScales": [
+        0.61971255547765991,
+        0.067603718688448527
+      ],
+      "SigmaF": 0.012516309826475064,
+      "NoiseSigma": 0.015954768912012193
+    }
+  },
+  "CAVH": {
+    "Metadata": {
+      "description": "CAV-H surrogate-generated aerodynamic reference grid",
+      "vehicle": "CAV-H",
+      "nOriginalObservations": 21,
+      "nMach": 100,
+      "nAlpha": 100,
+      "machBounds": [
+        3.5,
+        23
+      ],
+      "alphaBoundsDeg": [
+        10,
+        20
+      ],
+      "randomSeed": 42,
+      "modelClass": "FlexiblePhysicsConstrainedGPR",
+      "trainingMode": "Full available observation set",
+      "uncertaintyStatus": "Nominal, uncalibrated, pre-projection",
+      "domainNote": "InTrainingBounds indicates rectangular observed bounds; it does not imply independently validated interpolation.",
+      "gridNote": "Regular verification grid; not optimized for density",
+      "matlabVersion": "26.2.0.3468271 (R2026b) Update 2",
+      "createdUTC": "2026-11-19T18:56:05Z"
+    },
+    "gpCL": {
+      "Beta": 0.0050007004368324325,
+      "LengthScales": [
+        2.0310045223110187,
+        1.6156501318417194
+      ],
+      "SigmaF": 0.049774644284299042,
+      "NoiseSigma": 0.0064821447673515786
+    },
+    "gpCD_log": {
+      "Beta": 0.011785443632971062,
+      "LengthScales": [
+        1.3475695739551683,
+        1.2377318629093139
+      ],
+      "SigmaF": 0.0714092619399592,
+      "NoiseSigma": 0.031781272060870155
+    }
+  }
+}
