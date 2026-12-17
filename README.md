@@ -1,4 +1,4 @@
-![Hypersonic Aerodynamic Surrogate Research](assets/HGV_Banner.png)
+![Hypersonic Aerodynamic Surrogate Research](HGV_Banner.png)
 
 # Physics-Constrained Aerodynamic Surrogate Modeling for HGVs (CAV-L and CAV-H)
 **MATLAB Research Project | Hypersonic Aerodynamics | Gaussian Process Regression**
