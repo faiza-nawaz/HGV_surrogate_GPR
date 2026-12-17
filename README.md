@@ -3,9 +3,13 @@
 # Physics-Constrained Aerodynamic Surrogate Modeling for HGVs (CAV-L and CAV-H)
 **MATLAB Research Project | Hypersonic Aerodynamics | Gaussian Process Regression**
 
-Code, trained models, and synthetic aerodynamic datasets accompanying:
-> Faiza Nawaz, 
-"Aerodynamic Surrogate Modeling with Gaussian Process Regression and Uncertainty Quantification for Hypersonic Glide Vehicles," 2026
+## Overview
+
+This repository contains MATLAB implementations for developing and evaluating Gaussian Process Regression (GPR) surrogate models for hypersonic glide vehicle aerodynamic coefficients.
+
+The research investigates physics-constrained surrogate modeling of aerodynamic lift and drag, combining analytical aerodynamic relationships with data-driven residual corrections.
+
+The project considers CAV-L and CAV-H aerodynamic configurations and examines surrogate accuracy, physical consistency, and predictive uncertainty.
 
 ## Repository Contents
 - `Data/` — Published CAV-L (18 points) and CAV-H (21 points) aerodynamic observations (Duan et al., 2010).
